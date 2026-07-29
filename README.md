@@ -1,16 +1,22 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Bruce Chen</h1>
 
-<!--
-**RyanGosling0508/RyanGosling0508** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Research Assistant · Vision-Based Indoor Navigation · Computer Vision · Mobile Systems
+</p>
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work at the intersection of perception, navigation, and mobile engineering. As a research assistant, I contribute to research and prototyping for an indoor navigation project.
+
+My public GitHub focuses on the skills and ideas I can share while keeping team-owned source code, data, and research assets private.
+
+## Focus
+
+- Vision-based indoor navigation
+- Computer vision and research prototyping
+- Mobile systems with Swift and iOS
+- Python for experimentation and tooling
+
+## Current Work
+
+Most of my recent development takes place in private research repositories. This profile displays anonymized contribution activity without exposing project details.

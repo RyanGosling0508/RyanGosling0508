@@ -1,22 +1,21 @@
-<h1 align="center">Hi, I'm Bruce Chen</h1>
+# Bruce Chen
 
-<p align="center">
-  Research Assistant · Vision-Based Indoor Navigation · Computer Vision · Mobile Systems
-</p>
+Research assistant working on indoor navigation, computer vision, and mobile systems.
 
-## About Me
+## Research
 
-I work at the intersection of perception, navigation, and mobile engineering. As a research assistant, I contribute to research and prototyping for an indoor navigation project.
+- **Vision-based indoor navigation** — Prototyping mobile guidance using visual cues and spatial context.
+- **Indoor mapping** — Exploring how scans and floor plans can be turned into maps for indoor navigation.
 
-My public GitHub focuses on the skills and ideas I can share while keeping team-owned source code, data, and research assets private.
+Research code and data are maintained in private repositories.
 
-## Focus
+## Selected Project
 
-- Vision-based indoor navigation
-- Computer vision and research prototyping
-- Mobile systems with Swift and iOS
-- Python for experimentation and tooling
+**[Codex Workspace Router](https://github.com/RyanGosling0508/codex-workspace-router)** helps Codex users decide when to delegate work and choose which models to use for subagents. It includes a local console for testing and adjusting those policies.
 
-## Current Work
+<details>
+<summary>Other utilities</summary>
 
-Most of my recent development takes place in private research repositories. This profile displays anonymized contribution activity without exposing project details.
+- **[Best Buy Login Fix](https://github.com/RyanGosling0508/bestbuy-chinese-login-fix)** fixes a request-header encoding issue in Chinese-language Chrome.
+
+</details>
